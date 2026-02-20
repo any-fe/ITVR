@@ -1,0 +1,83 @@
+body {
+    font-family: "Montserrat";
+}
+
+.news-section {
+    padding: 80px 20px;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 2.8rem;
+    text-align: center;
+    margin-bottom: 60px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #0099ff, #00cc99);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.news-block {
+    padding-bottom: 40px;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+
+.news-block h3 {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #ffffff;
+    transition: color 0.3s;
+}
+
+.news-block h3:hover {
+    color: #66ccff;
+}
+
+.news-block p {
+    font-size: 1.25rem;
+    color: #f0f0f0;
+    margin-bottom: 12px;
+    text-align: justify;
+    line-height: 1.8;
+    transition: color 0.3s;
+}
+
+.news-block p:hover {
+    color: #ddddff;
+}
+
+.date {
+    font-size: 1rem;
+    color: #aaa;
+    display: block;
+    margin-top: 12px;
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    .news-block h3 {
+        font-size: 1.6rem;
+    }
+
+    .news-block p {
+        font-size: 1.1rem;
+    }
+}

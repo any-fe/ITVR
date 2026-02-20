@@ -1,0 +1,90 @@
+body {
+    background-color: #433D60 !important;
+    font-family: "Montserrat";
+}
+
+.join-form {
+    font-family: "Montserrat";
+}
+
+
+.line-tu {
+    background: linear-gradient(252deg, rgba(52, 48, 69, 1) 0%, rgba(192, 183, 232, 1) 35%, rgba(129, 118, 175, 1) 70%, rgba(52, 48, 69, 1) 100%);
+    width: 414px;
+    margin: 0 auto;
+    height: 1px;
+}
+
+.join-form-title, .join-form-text {
+    font-size: 36px;
+    color: #fff;
+}
+
+.join-form-title {
+    margin-top: 90px;
+    font-weight: 700;
+}
+
+.join-form-text {
+    font-weight: 300;
+}
+
+.form-subject, .form-inp, .form-tell {
+    background: transparent;
+    outline: none;
+    color: #fff;
+    border: 2px solid #FFF;
+    font-size: 14px;
+    border-radius: 40px;
+}
+
+.form-subject, .form-inp {
+    height: 72px;
+}
+
+.form-tell {
+    height: 210px;
+    text-align: start;
+    resize: none;
+}
+
+.form-subject::placeholder, .form-inp::placeholder, .form-tell::placeholder {
+    color: #FFF;
+}
+
+.send-btn, .send-button {
+    background: linear-gradient(90deg, rgba(129, 118, 175, 1) 0%, rgba(192, 183, 232, 1) 100%);
+    border: none !important;
+    font-size: 12px;
+    color: #343045;
+    border-radius: 40px;
+}
+
+.send-btn {
+    padding: 17px 0;
+}
+
+.send-button {
+    padding: 17px 53px;
+}
+
+.form-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.step {
+    background: linear-gradient(135deg, #292e49, #536976);
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    margin: 10px;
+}
+
+.join-form {
+    background: radial-gradient(circle, rgba(64, 58, 95, 1), rgba(33, 30, 46, 1) 65%);
+    padding: 40px;
+    border-radius: 100px;
+}

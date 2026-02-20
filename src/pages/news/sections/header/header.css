@@ -1,0 +1,86 @@
+header {
+    position: sticky;
+    top: 0;
+    z-index: 9;
+    background-color: #433d60;
+    font-family: "Montserrat";
+}
+
+#nav {
+    position: relative;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+
+#nav:after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 2px;
+    background-color: #dad1ff;
+    transition: 0.3s ease;
+}
+
+#nav:hover {
+    color: #dad1ff !important;
+}
+
+#nav:hover::after {
+    width: 100%;
+}
+
+.main {
+    background-color: #433d60;
+    width: 100%;
+}
+
+.nav-link {
+    font-size: 12px !important;
+    color: #fff !important;
+}
+
+.header-button1,
+.header-button2 {
+    width: 154px;
+    height: 48px;
+    background-color: #433d60;
+    border: 2px solid #fff;
+    border-radius: 40px;
+    font-size: 12px;
+}
+
+.header-button2 {
+    background: linear-gradient(90deg, rgba(129, 118, 175, 1) 0%, rgba(192, 183, 232, 1) 100%);
+    color: #343045;
+    border: none;
+
+}
+
+#btn {
+    transition: all 0.3s ease;
+}
+
+#btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(129, 118, 175, 0.4);
+    cursor: pointer;
+}
+
+.header-inner {
+    width: 30%;
+}
+
+@media (max-width: 1199.98px) {
+
+    .header-button1,
+    .header-button2 {
+        width: 100%;
+    }
+
+    .header-inner {
+        width: 100%;
+    }
+
+}
